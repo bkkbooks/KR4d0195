@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4d0195/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 撰
+  hash: sha256:6c5ae9564292c109a98624cf08856367b16e5d2522cee022cc1426a225739c9a
+metadata:
+  title: 東萊先生詩集
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 00:30:24.467578'
+  source:
+    repository: kanripo
+    path: KR4d0195/KR4d0195_000.txt
+hash: sha256:bfcfef81a391a103f4423bc31bfcda883f07f6aeb409463f85dfee626e627fab
