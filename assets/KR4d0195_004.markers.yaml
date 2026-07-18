@@ -45,6 +45,7 @@ markers:
   - {type: substitution, offset: 116, original: 㸔, replacement: 看, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19959}}
   - {type: punctuation, offset: 122, content: (, id: KR4d0195_krp_004-bkkpn1}
   - {type: variant, offset: 122, length: 0, content: '', WYG: 陳生}
+  - {type: voice, offset: 122, length: 7, name: note, id: n1}
   - {type: punctuation, offset: 124, content: /, id: KR4d0195_krp_004-bkkpn2}
   - {type: variant, offset: 124, length: 3, content: 陳生圖, WYG: ''}
   - {type: punctuation, offset: 126, content: ), id: KR4d0195_krp_004-bkkpn3}
@@ -119,6 +120,7 @@ markers:
   - {type: line-break, offset: 284, content: '', id: KR4d0195_SBCK_004-1b08}
   - {type: punctuation, offset: 288, content: (, id: KR4d0195_krp_004-bkkpn7}
   - {type: variant, offset: 288, length: 0, content: '', WYG: 掃渠一}
+  - {type: voice, offset: 288, length: 6, name: note, id: n2}
   - {type: punctuation, offset: 291, content: /, id: KR4d0195_krp_004-bkkpn8}
   - {type: variant, offset: 291, length: 3, content: 掃渠一, WYG: ''}
   - {type: punctuation, offset: 294, content: ), id: KR4d0195_krp_004-bkkpn9}
@@ -155,6 +157,7 @@ markers:
   - {type: line-break, offset: 358, content: '', id: KR4d0195_SBCK_004-2a02}
   - {type: punctuation, offset: 358, content: (, id: KR4d0195_krp_004-bkkpn10}
   - {type: variant, offset: 358, length: 3, content: 不可無, WYG: ''}
+  - {type: voice, offset: 358, length: 7, name: note, id: n3}
   - {type: punctuation, offset: 361, content: /, id: KR4d0195_krp_004-bkkpn11}
   - {type: punctuation, offset: 365, content: ), id: KR4d0195_krp_004-bkkpn12}
   - {type: 'kr:newline', offset: 365, content: '
@@ -180,6 +183,7 @@ markers:
       ', id: KR4d0195_krp_004-bkkkrnewl29}
   - {type: line-break, offset: 425, content: '', id: KR4d0195_SBCK_004-2a06}
   - {type: punctuation, offset: 425, content: (, id: KR4d0195_krp_004-bkkpn13}
+  - {type: voice, offset: 425, length: 4, name: note, id: n4}
   - {type: punctuation, offset: 427, content: /, id: KR4d0195_krp_004-bkkpn14}
   - {type: variant, offset: 427, length: 2, content: 襲一, WYG: ''}
   - {type: punctuation, offset: 429, content: ), id: KR4d0195_krp_004-bkkpn15}
@@ -202,6 +206,7 @@ markers:
   - {type: line-break, offset: 489, content: '', id: KR4d0195_SBCK_004-2a10}
   - {type: punctuation, offset: 489, content: (, id: KR4d0195_krp_004-bkkpn16}
   - {type: variant, offset: 489, length: 0, content: '', WYG: 謂信}
+  - {type: voice, offset: 489, length: 4, name: note, id: n5}
   - {type: punctuation, offset: 491, content: /, id: KR4d0195_krp_004-bkkpn17}
   - {type: variant, offset: 491, length: 2, content: 謂信, WYG: ''}
   - {type: punctuation, offset: 493, content: ), id: KR4d0195_krp_004-bkkpn18}
@@ -338,6 +343,7 @@ markers:
       ', id: KR4d0195_krp_004-bkkkrnewl57}
   - {type: line-break, offset: 814, content: '', id: KR4d0195_SBCK_004-3a10}
   - {type: punctuation, offset: 814, content: (, id: KR4d0195_krp_004-bkkpn19}
+  - {type: voice, offset: 814, length: 18, name: note, id: n6}
   - {type: substitution, offset: 822, original: 䰟, replacement: 魂, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17553}}
   - {type: punctuation, offset: 823, content: /, id: KR4d0195_krp_004-bkkpn20}
   - {type: punctuation, offset: 832, content: ), id: KR4d0195_krp_004-bkkpn21}
@@ -1051,6 +1057,7 @@ markers:
   - {type: line-break, offset: 2617, content: '', id: KR4d0195_SBCK_004-8b04}
   - {type: punctuation, offset: 2617, content: (, id: KR4d0195_krp_004-bkkpn22}
   - {type: variant, offset: 2617, length: 20, content: 莫羡踏春陽夙受祖師印得遊夫子墻直言無異理, WYG: ''}
+  - {type: voice, offset: 2617, length: 195, name: note, id: n7}
   - {type: punctuation, offset: 2637, content: /, id: KR4d0195_krp_004-bkkpn23}
   - {type: punctuation, offset: 2657, content: ), id: KR4d0195_krp_004-bkkpn24}
   - {type: 'kr:newline', offset: 2657, content: '
@@ -1213,6 +1220,7 @@ markers:
   - {type: substitution, offset: 3055, original: 㑹, replacement: 會, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-0002}}
   - {type: punctuation, offset: 3063, content: (, id: KR4d0195_krp_004-bkkpn37}
   - {type: variant, offset: 3063, length: 6, content: 諸人争收璧書, WYG: ''}
+  - {type: voice, offset: 3063, length: 13, name: note, id: n8}
   - {type: substitution, offset: 3065, original: 争, replacement: 爭, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19460}}
   - {type: punctuation, offset: 3069, content: /, id: KR4d0195_krp_004-bkkpn38}
   - {type: punctuation, offset: 3076, content: ), id: KR4d0195_krp_004-bkkpn39}
@@ -1416,6 +1424,7 @@ markers:
   - {type: substitution, offset: 3619, original: 輙, replacement: 輒, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18316}}
   - {type: punctuation, offset: 3627, content: (, id: KR4d0195_krp_004-bkkpn40}
   - {type: variant, offset: 3627, length: 2, content: 名御, WYG: 慎}
+  - {type: voice, offset: 3627, length: 2, name: note, id: n9}
   - {type: punctuation, offset: 3628, content: /, id: KR4d0195_krp_004-bkkpn41}
   - {type: punctuation, offset: 3629, content: ), id: KR4d0195_krp_004-bkkpn42}
   - {type: 'kr:newline', offset: 3633, content: '
@@ -1662,4 +1671,4 @@ markers:
   - {type: variant, offset: 4236, length: 0, content: '', WYG: 欽定四庫全書東萊詩集巻五宋吕本中撰}
   - {type: page-break, offset: 4236, content: '', id: KR4d0195_WYG_005-1a, image: WYG1136/WYG1136-0711c.png}
   back: []
-hash: sha256:7d4a3ecda45f6b264d89f8db3b37a420249360df1bc2d0e8380e4e4141790dd3
+hash: sha256:ad4c607e4c444ea308d4ddf10beb9fbead083294d1196cfe351e6ac6809fed31

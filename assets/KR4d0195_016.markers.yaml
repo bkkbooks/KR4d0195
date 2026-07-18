@@ -102,6 +102,7 @@ markers:
   - {type: indent, offset: 234, content: 　　　, id: KR4d0195_krp_016-bkkind4}
   - {type: page-break, offset: 234, content: '', id: KR4d0195_WYG_016-2a, image: WYG1136/WYG1136-0792a.png}
   - {type: punctuation, offset: 238, content: (, id: KR4d0195_krp_016-bkkpn1}
+  - {type: voice, offset: 238, length: 11, name: note, id: n1}
   - {type: variant, offset: 242, length: 1, content: 寄, SBCK: 􅀉}
   - {type: punctuation, offset: 249, content: ), id: KR4d0195_krp_016-bkkpn2}
   - {type: 'kr:newline', offset: 249, content: '
@@ -279,6 +280,7 @@ markers:
   - {type: line-break, offset: 689, content: '', id: KR4d0195_SBCK_016-3a02}
   - {type: indent, offset: 689, content: 　　　, id: KR4d0195_krp_016-bkkind10}
   - {type: punctuation, offset: 694, content: (, id: KR4d0195_krp_016-bkkpn3}
+  - {type: voice, offset: 694, length: 9, name: note, id: n2}
   - {type: substitution, offset: 698, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
   - {type: variant, offset: 699, length: 0, content: '', WYG: 西}
   - {type: punctuation, offset: 703, content: ), id: KR4d0195_krp_016-bkkpn4}
@@ -944,6 +946,7 @@ markers:
   - {type: indent, offset: 2321, content: 　　　, id: KR4d0195_krp_016-bkkind33}
   - {type: punctuation, offset: 2322, content: (, id: KR4d0195_krp_016-bkkpn5}
   - {type: variant, offset: 2322, length: 2, content: 名御, WYG: 慎}
+  - {type: voice, offset: 2322, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2323, content: /, id: KR4d0195_krp_016-bkkpn6}
   - {type: punctuation, offset: 2324, content: ), id: KR4d0195_krp_016-bkkpn7}
   - {type: 'kr:newline', offset: 2325, content: '
@@ -952,6 +955,7 @@ markers:
   - {type: line-break, offset: 2325, content: '', id: KR4d0195_SBCK_016-7b05}
   - {type: punctuation, offset: 2326, content: (, id: KR4d0195_krp_016-bkkpn8}
   - {type: variant, offset: 2326, length: 2, content: 名御, WYG: 慎}
+  - {type: voice, offset: 2326, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 2327, content: /, id: KR4d0195_krp_016-bkkpn9}
   - {type: punctuation, offset: 2328, content: ), id: KR4d0195_krp_016-bkkpn10}
   - {type: variant, offset: 2334, length: 1, content: 䆫, WYG: 窓}
@@ -1251,4 +1255,4 @@ markers:
   - {type: variant, offset: 3034, length: 0, content: '', WYG: 欽定四庫全書東萊詩集巻十七宋吕本中撰}
   - {type: page-break, offset: 3034, content: '', id: KR4d0195_WYG_017-1a, image: WYG1136/WYG1136-0798a.png}
   back: []
-hash: sha256:d8ea7a55c576b59258ca7e189d90592f7dab8b6af2cc71b6b65f516f3d2e9034
+hash: sha256:765754a98f2a561bd663ad9a9760f94b1610f6a5085a3ad7508c62a00aa5b713

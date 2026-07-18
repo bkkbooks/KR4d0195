@@ -140,6 +140,7 @@ markers:
   - {type: line-break, offset: 346, content: '', id: KR4d0195_SBCK_019-2a03}
   - {type: punctuation, offset: 354, content: (, id: KR4d0195_krp_019-bkkpn1}
   - {type: variant, offset: 354, length: 11, content: 議陳公所知宏甫頃常爲諌, WYG: ''}
+  - {type: voice, offset: 354, length: 11, name: note, id: n1}
   - {type: punctuation, offset: 359, content: /, id: KR4d0195_krp_019-bkkpn2}
   - {type: substitution, offset: 363, original: 爲, replacement: 為, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19875}}
   - {type: punctuation, offset: 365, content: ), id: KR4d0195_krp_019-bkkpn3}
@@ -346,6 +347,7 @@ markers:
       ', id: KR4d0195_krp_019-bkkkrnewl65}
   - {type: line-break, offset: 922, content: '', id: KR4d0195_SBCK_019-3b06}
   - {type: punctuation, offset: 930, content: (, id: KR4d0195_krp_019-bkkpn4}
+  - {type: voice, offset: 930, length: 23, name: note, id: n2}
   - {type: punctuation, offset: 941, content: /, id: KR4d0195_krp_019-bkkpn5}
   - {type: punctuation, offset: 953, content: ), id: KR4d0195_krp_019-bkkpn6}
   - {type: 'kr:newline', offset: 953, content: '
@@ -620,6 +622,7 @@ markers:
   - {type: variant, offset: 1692, length: 1, content: 𥿄, WYG: 紙}
   - {type: punctuation, offset: 1703, content: (, id: KR4d0195_krp_019-bkkpn7}
   - {type: variant, offset: 1703, length: 0, content: '', WYG: 上人}
+  - {type: voice, offset: 1703, length: 14, name: note, id: n3}
   - {type: variant, offset: 1704, length: 1, content: 寄, SBCK: 􅀉}
   - {type: punctuation, offset: 1705, content: /, id: KR4d0195_krp_019-bkkpn8}
   - {type: variant, offset: 1705, length: 2, content: 上人, WYG: 彦禮彦冲原}
@@ -708,6 +711,7 @@ markers:
   - {type: line-break, offset: 1943, content: '', id: KR4d0195_SBCK_019-6a09}
   - {type: punctuation, offset: 1948, content: (, id: KR4d0195_krp_019-bkkpn13}
   - {type: substitution, offset: 1948, original: 徳, replacement: 德, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20773}}
+  - {type: voice, offset: 1948, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1950, content: ), id: KR4d0195_krp_019-bkkpn14}
   - {type: variant, offset: 1951, length: 1, content: 莫, WYG: 暮}
   - {type: substitution, offset: 1959, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
@@ -722,6 +726,7 @@ markers:
   - {type: line-break, offset: 1983, content: '', id: KR4d0195_SBCK_019-6a11}
   - {type: punctuation, offset: 1985, content: (, id: KR4d0195_krp_019-bkkpn15}
   - {type: variant, offset: 1985, length: 0, content: '', WYG: 諸公皆從}
+  - {type: voice, offset: 1985, length: 8, name: note, id: n5}
   - {type: substitution, offset: 1988, original: 游, replacement: 遊, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17515}}
   - {type: punctuation, offset: 1989, content: /, id: KR4d0195_krp_019-bkkpn16}
   - {type: variant, offset: 1989, length: 4, content: 諸公皆從, WYG: ''}
@@ -742,6 +747,7 @@ markers:
   - {type: variant, offset: 2022, length: 1, content: 說, WYG: 説原仲}
   - {type: substitution, offset: 2022, original: 說, replacement: 説, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19811}}
   - {type: punctuation, offset: 2023, content: (, id: KR4d0195_krp_019-bkkpn18}
+  - {type: voice, offset: 2023, length: 4, name: note, id: n6}
   - {type: punctuation, offset: 2025, content: /, id: KR4d0195_krp_019-bkkpn19}
   - {type: variant, offset: 2025, length: 2, content: 原仲, WYG: ''}
   - {type: punctuation, offset: 2027, content: ), id: KR4d0195_krp_019-bkkpn20}
@@ -767,6 +773,7 @@ markers:
   - {type: line-break, offset: 2077, content: '', id: KR4d0195_SBCK_019-6b06}
   - {type: punctuation, offset: 2077, content: (, id: KR4d0195_krp_019-bkkpn21}
   - {type: variant, offset: 2077, length: 0, content: '', WYG: 王輔嗣卦解去安身莫若無競修已莫若}
+  - {type: voice, offset: 2077, length: 31, name: note, id: n7}
   - {type: substitution, offset: 2085, original: 禄, replacement: 祿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20754}}
   - {type: punctuation, offset: 2092, content: /, id: KR4d0195_krp_019-bkkpn22}
   - {type: variant, offset: 2092, length: 16, content: 王輔嗣卦解云安身莫若無競修已莫若, WYG: ''}
@@ -786,6 +793,7 @@ markers:
   - {type: line-break, offset: 2148, content: '', id: KR4d0195_SBCK_019-6b09}
   - {type: punctuation, offset: 2148, content: (, id: KR4d0195_krp_019-bkkpn24}
   - {type: variant, offset: 2148, length: 0, content: '', WYG: 才叔諌議張公也初}
+  - {type: voice, offset: 2148, length: 16, name: note, id: n8}
   - {type: punctuation, offset: 2156, content: /, id: KR4d0195_krp_019-bkkpn25}
   - {type: variant, offset: 2156, length: 8, content: 才叔諌議張公也初, WYG: ''}
   - {type: punctuation, offset: 2164, content: ), id: KR4d0195_krp_019-bkkpn26}
@@ -887,6 +895,7 @@ markers:
   - {type: punctuation, offset: 2390, content: (, id: KR4d0195_krp_019-bkkpn27}
   - {type: variant, offset: 2390, length: 0, content: '', WYG: 明叔}
   - {type: substitution, offset: 2390, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
+  - {type: voice, offset: 2390, length: 4, name: note, id: n9}
   - {type: punctuation, offset: 2392, content: /, id: KR4d0195_krp_019-bkkpn28}
   - {type: variant, offset: 2392, length: 2, content: 明叔, WYG: ''}
   - {type: punctuation, offset: 2394, content: ), id: KR4d0195_krp_019-bkkpn29}
@@ -897,10 +906,12 @@ markers:
   - {type: substitution, offset: 2408, original: 槁, replacement: 稿, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18631}}
   - {type: punctuation, offset: 2409, content: (, id: KR4d0195_krp_019-bkkpn30}
   - {type: substitution, offset: 2409, original: 彦, replacement: 彥, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20772}}
+  - {type: voice, offset: 2409, length: 2, name: note, id: n10}
   - {type: punctuation, offset: 2411, content: ), id: KR4d0195_krp_019-bkkpn31}
   - {type: substitution, offset: 2419, original: 懐, replacement: 懷, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20626}}
   - {type: punctuation, offset: 2421, content: (, id: KR4d0195_krp_019-bkkpn32}
   - {type: variant, offset: 2421, length: 0, content: '', WYG: 南上人收二董詩}
+  - {type: voice, offset: 2421, length: 14, name: note, id: n11}
   - {type: variant, offset: 2427, length: 8, content: 冨南上人收二董時, WYG: 富}
   - {type: punctuation, offset: 2428, content: /, id: KR4d0195_krp_019-bkkpn33}
   - {type: punctuation, offset: 2435, content: ), id: KR4d0195_krp_019-bkkpn34}
@@ -937,6 +948,7 @@ markers:
   - {type: variant, offset: 2514, length: 1, content: 行, WYG: ''}
   - {type: punctuation, offset: 2518, content: (, id: KR4d0195_krp_019-bkkpn35}
   - {type: variant, offset: 2518, length: 1, content: 名, WYG: 須}
+  - {type: voice, offset: 2518, length: 2, name: note, id: n12}
   - {type: punctuation, offset: 2519, content: /, id: KR4d0195_krp_019-bkkpn36}
   - {type: variant, offset: 2519, length: 1, content: 御, WYG: 慎}
   - {type: punctuation, offset: 2520, content: ), id: KR4d0195_krp_019-bkkpn37}
@@ -1816,6 +1828,7 @@ markers:
   - {type: line-break, offset: 4596, content: '', id: KR4d0195_SBCK_019-14a07}
   - {type: punctuation, offset: 4611, content: (, id: KR4d0195_krp_019-bkkpn38}
   - {type: variant, offset: 4611, length: 0, content: '', WYG: 焦君居家}
+  - {type: voice, offset: 4611, length: 8, name: note, id: n13}
   - {type: punctuation, offset: 4615, content: /, id: KR4d0195_krp_019-bkkpn39}
   - {type: variant, offset: 4615, length: 4, content: 焦君居家, WYG: ''}
   - {type: punctuation, offset: 4619, content: ), id: KR4d0195_krp_019-bkkpn40}
@@ -1909,4 +1922,4 @@ markers:
   - {type: variant, offset: 4830, length: 0, content: '', WYG: 欽定四庫全書東萊詩集巻二十宋吕本中撰}
   - {type: page-break, offset: 4830, content: '', id: KR4d0195_WYG_020-1a, image: WYG1136/WYG1136-0823c.png}
   back: []
-hash: sha256:a8591b7edc758129f2a37ec0b82a4ea6e8279e418e8a74bd29f8f1cc3dd67ec4
+hash: sha256:66ed4d05c7758c6f9d1c56dcf52b9f6b0745535addeb33ab9c7bf9959b0f7717
